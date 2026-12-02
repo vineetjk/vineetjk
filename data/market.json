@@ -2,21 +2,19 @@
   "version": 1,
   "listedOn": "2026-10-06",
   "price": 7970,
-  "prevClose": 8380,
+  "prevClose": 7970,
   "ath": 21985,
   "session": {
-    "date": "2026-12-01",
-    "status": "closed",
-    "o": 8380,
-    "h": 8380,
+    "date": "2026-12-02",
+    "status": "open",
+    "o": 7970,
+    "h": 7970,
     "l": 7970,
     "v": 0,
     "trades": 0,
-    "flags": [],
-    "c": 7970,
-    "fv": 6325
+    "flags": []
   },
-  "nextOpen": "2026-12-02",
+  "nextOpen": null,
   "candles": [
     {
       "d": "2026-06-30",
@@ -1387,5 +1385,5 @@
     "source": "graphql",
     "perShare": 0
   },
-  "updatedAt": "2026-12-01T15:51:24.715Z"
+  "updatedAt": "2026-12-02T07:48:56.568Z"
 }
