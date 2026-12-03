@@ -1,20 +1,22 @@
 {
   "version": 1,
   "listedOn": "2026-10-06",
-  "price": 7515,
+  "price": 7150,
   "prevClose": 7515,
   "ath": 21985,
   "session": {
     "date": "2026-12-03",
-    "status": "open",
+    "status": "closed",
     "o": 7515,
     "h": 7515,
-    "l": 7515,
+    "l": 7150,
     "v": 0,
     "trades": 0,
-    "flags": []
+    "flags": [],
+    "c": 7150,
+    "fv": 5700
   },
-  "nextOpen": null,
+  "nextOpen": "2026-12-04",
   "candles": [
     {
       "d": "2026-06-30",
@@ -1084,6 +1086,15 @@
       "c": 7515,
       "v": 0,
       "fv": 5700
+    },
+    {
+      "d": "2026-12-03",
+      "o": 7515,
+      "h": 7515,
+      "l": 7150,
+      "c": 7150,
+      "v": 0,
+      "fv": 5700
     }
   ],
   "holders": {
@@ -1315,6 +1326,10 @@
   ],
   "news": [
     {
+      "t": "2026-12-03T12:27:25.177Z",
+      "text": "Closing bell: $VJK ₹71.50 ▼ -4.86%, fair value ₹57.00"
+    },
+    {
       "t": "2026-12-02T10:59:02.740Z",
       "text": "Closing bell: $VJK ₹75.15 ▼ -5.71%, fair value ₹57.00"
     },
@@ -1357,10 +1372,6 @@
     {
       "t": "2026-11-18T12:16:35.027Z",
       "text": "Closing bell: $VJK ₹125.10 ▼ -4.06%, fair value ₹100.00"
-    },
-    {
-      "t": "2026-11-17T12:30:11.126Z",
-      "text": "Closing bell: $VJK ₹130.40 ▼ -5.30%, fair value ₹101.25"
     }
   ],
   "processed": [
@@ -1394,5 +1405,5 @@
     "source": "graphql",
     "perShare": 0
   },
-  "updatedAt": "2026-12-03T03:54:03.414Z"
+  "updatedAt": "2026-12-03T12:27:25.177Z"
 }
