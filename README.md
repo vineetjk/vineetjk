@@ -23,7 +23,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/ticker.b91f6dc176.svg"><img src="assets/light/ticker.1fdd998279.svg" width="100%" alt="$VJK ₹65.45 -3.96%. market closed. Closing bell: $VJK ₹65.45 ▼ -3.96%, fair value ₹54.75"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/quote.bd8318b2d6.svg"><img src="assets/light/quote.fdb387eb70.svg" width="100%" alt="$VJK at ₹65.45, -3.96% at last close, market closed. Fair value from commits: ₹52.45. Circuit band ₹61.35 to ₹74.95."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/quote.e7b71096d3.svg"><img src="assets/light/quote.10da8a7bb3.svg" width="100%" alt="$VJK at ₹65.45, -3.96% at last close, market closed. Fair value from commits: ₹52.45. Circuit band ₹61.35 to ₹74.95."></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/chart.8fded3b81c.svg"><img src="assets/light/chart.1776b4d4eb.svg" width="100%" alt="Daily candlestick chart of $VJK over 80 sessions from 17 Aug, with the fair value implied by commit activity. Last price 65.45."></picture></p>
 
@@ -34,7 +34,7 @@
 
 <p align="center"><sub>Buttons open a pre-filled issue. Hit <b>Create</b> to place your order.</sub></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/book.8474b25884.svg"><img src="assets/light/book.a29a8ac034.svg" width="100%" alt="Largest shareholder: @Santhu32144 with 55 shares. Last trade: buy 5 at ₹131.40. Market is closed. New orders go through at 09:15 IST on Tue 08 Dec."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/book.dd885a26bc.svg"><img src="assets/light/book.20563c05d8.svg" width="100%" alt="Largest shareholder: @Santhu32144 with 55 shares. Last trade: buy 5 at ₹131.40. Market is closed. New orders go through at 09:15 IST on Wed 09 Dec."></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/fundamentals.2db9b31af5.svg"><img src="assets/light/fundamentals.73aca56f40.svg" width="100%" alt="Fundamentals from GitHub: 1 contributions in 30 days, 332 in a year, 0-day streak, 56 public repos, 37 stars, 20 followers, 21 merged PRs. Top languages: C, JavaScript, HTML."></picture></p>
 
@@ -49,7 +49,7 @@
 <p>There's no server behind this. A GitHub Action runs at the open, at the close and whenever someone places an order, then redraws these images. Every trade is in <a href="data/market.json">data/market.json</a>.</p>
 </details>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.01323b0e3f.svg"><img src="assets/light/footer.058101dc18.svg" width="100%" alt="Just a game with fake money. Last updated 07 Dec 2026, 15:55 IST."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.f472b23907.svg"><img src="assets/light/footer.f483a7c5eb.svg" width="100%" alt="Just a game with fake money. Last updated 08 Dec 2026, 16:17 IST."></picture></p>
 
 <p align="center"><a href="https://buymeacoffee.com/vineetjk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/coffee.7d22460e64.svg"><img src="assets/light/coffee.4e10ab1615.svg" height="44" alt="Buy me a coffee"></picture></a></p>
 
