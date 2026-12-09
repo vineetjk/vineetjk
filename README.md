@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/city.307fcc6a1a.svg"><img src="assets/light/city.3192dac16e.svg" width="100%" alt="Commit City: a Bengaluru that grows with my GitHub contributions, 1,042 so far since 2018. It has 16 buildings, one for each of my public repos (CloudSea, AllergySafe, quiettv, skills-code-with-codespaces, 3d-ticket-kiosk and 11 more). Commit Soudha, the town hall, is 35% built and opens at 1,500 contributions. 10 BMTC buses carry the pull requests I merged this year. Banner planes fly my DEV posts. The Commit Metro train runs through it with my last 53 weeks, one coach per week and one window per day, lit for days I committed, and stops at Commit Street, where $VJK trades at ₹65.45. It's dawn in Bengaluru."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/city.6de178e949.svg"><img src="assets/light/city.18d629d763.svg" width="100%" alt="Commit City: a Bengaluru that grows with my GitHub contributions, 1,043 so far since 2018. It has 16 buildings, one for each of my public repos (CloudSea, AllergySafe, quiettv, skills-code-with-codespaces, 3d-ticket-kiosk and 11 more). Commit Soudha, the town hall, is 35% built and opens at 1,500 contributions. 10 BMTC buses carry the pull requests I merged this year. Banner planes fly my DEV posts. The Commit Metro train runs through it with my last 53 weeks, one coach per week and one window per day, lit for days I committed, and stops at Commit Street, where $VJK trades at ₹65.45. It's day in Bengaluru."></picture></p>
 
 <p align="center"><sub>The sky follows the time in Bengaluru. Pick a time of day to see the city then.</sub><br>
 <a href="https://github.com/vineetjk/vineetjk/blob/HEAD/views/dawn.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/light-dawn.c0781e5e99.svg"><img src="assets/light/light-dawn.6c489f0a15.svg" height="34" alt="See Commit City at dawn"></picture></a> <a href="https://github.com/vineetjk/vineetjk/blob/HEAD/views/day.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/light-day.76f0d9d739.svg"><img src="assets/light/light-day.ba0bb15de2.svg" height="34" alt="See Commit City at day"></picture></a> <a href="https://github.com/vineetjk/vineetjk/blob/HEAD/views/dusk.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/light-dusk.b32a862c01.svg"><img src="assets/light/light-dusk.1ed723678d.svg" height="34" alt="See Commit City at dusk"></picture></a> <a href="https://github.com/vineetjk/vineetjk/blob/HEAD/views/night.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/light-night.85cbf61604.svg"><img src="assets/light/light-night.2ccc04edca.svg" height="34" alt="See Commit City at night"></picture></a></p>
@@ -21,9 +21,9 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sign.7bbc92792e.svg"><img src="assets/light/sign.6c69be064b.svg" width="100%" alt="COMMIT STREET, in golden lights"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/ticker.b91f6dc176.svg"><img src="assets/light/ticker.1fdd998279.svg" width="100%" alt="$VJK ₹65.45 -3.96%. market closed. Closing bell: $VJK ₹65.45 ▼ -3.96%, fair value ₹54.75"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/ticker.db7ceee836.svg"><img src="assets/light/ticker.a6bb2bb464.svg" width="100%" alt="$VJK ₹65.45 -3.96%. market closed. Closing bell: $VJK ₹65.45 ▼ -3.96%, fair value ₹54.75"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/quote.e7b71096d3.svg"><img src="assets/light/quote.10da8a7bb3.svg" width="100%" alt="$VJK at ₹65.45, -3.96% at last close, market closed. Fair value from commits: ₹52.45. Circuit band ₹61.35 to ₹74.95."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/quote.88777bc7af.svg"><img src="assets/light/quote.858bbd943f.svg" width="100%" alt="$VJK at ₹65.45, -3.96% at last close, market closed. Fair value from commits: ₹54.75. Circuit band ₹61.35 to ₹74.95."></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/chart.8fded3b81c.svg"><img src="assets/light/chart.1776b4d4eb.svg" width="100%" alt="Daily candlestick chart of $VJK over 80 sessions from 17 Aug, with the fair value implied by commit activity. Last price 65.45."></picture></p>
 
@@ -34,9 +34,9 @@
 
 <p align="center"><sub>Buttons open a pre-filled issue. Hit <b>Create</b> to place your order.</sub></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/book.dd885a26bc.svg"><img src="assets/light/book.20563c05d8.svg" width="100%" alt="Largest shareholder: @Santhu32144 with 55 shares. Last trade: buy 5 at ₹131.40. Market is closed. New orders go through at 09:15 IST on Wed 09 Dec."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/book.fecd7fa779.svg"><img src="assets/light/book.7fd929ce8e.svg" width="100%" alt="Largest shareholder: @Santhu32144 with 55 shares. Last trade: buy 5 at ₹131.40. Market is closed. New orders go through at 09:15 IST on Thu 10 Dec."></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/fundamentals.2db9b31af5.svg"><img src="assets/light/fundamentals.73aca56f40.svg" width="100%" alt="Fundamentals from GitHub: 1 contributions in 30 days, 332 in a year, 0-day streak, 56 public repos, 37 stars, 20 followers, 21 merged PRs. Top languages: C, JavaScript, HTML."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/fundamentals.54b7cf8052.svg"><img src="assets/light/fundamentals.bc2faa1234.svg" width="100%" alt="Fundamentals from GitHub: 2 contributions in 30 days, 333 in a year, 1-day streak, 56 public repos, 37 stars, 20 followers, 21 merged PRs. Top languages: C, JavaScript, HTML."></picture></p>
 
 <details>
 <summary>How does this work?</summary>
@@ -49,7 +49,7 @@
 <p>There's no server behind this. A GitHub Action runs at the open, at the close and whenever someone places an order, then redraws these images. Every trade is in <a href="data/market.json">data/market.json</a>.</p>
 </details>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.f472b23907.svg"><img src="assets/light/footer.f483a7c5eb.svg" width="100%" alt="Just a game with fake money. Last updated 08 Dec 2026, 16:17 IST."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.ee2ed4a4c8.svg"><img src="assets/light/footer.30d0450111.svg" width="100%" alt="Just a game with fake money. Last updated 09 Dec 2026, 16:31 IST."></picture></p>
 
 <p align="center"><a href="https://buymeacoffee.com/vineetjk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/coffee.7d22460e64.svg"><img src="assets/light/coffee.4e10ab1615.svg" height="44" alt="Buy me a coffee"></picture></a></p>
 
