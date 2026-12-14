@@ -5,7 +5,7 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/42497152?u=56bd4a2e2e27f41492a6e8e676c9c680ddb89e01&v=4",
   "followers": 20,
   "repos": 57,
-  "stars": 37,
+  "stars": 38,
   "mergedPRs": 21,
   "languages": [
     {
@@ -16,27 +16,27 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 5179862
+      "size": 5252896
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "size": 2705521
+      "size": 2709967
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "size": 1246206
+      "size": 1270569
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "size": 437019
+      "size": 481631
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "size": 383619
+      "size": 388143
     },
     {
       "name": "Other",
@@ -1507,7 +1507,7 @@
     },
     {
       "d": "2026-12-14",
-      "c": 19
+      "c": 22
     }
   ],
   "stations": [
@@ -1549,13 +1549,13 @@
     {
       "name": "kofra",
       "color": "#3178c6",
-      "stars": 0,
-      "commits": 18,
+      "stars": 1,
+      "commits": 21,
       "week": "2026-12-13"
     }
   ],
   "lifetime": {
-    "total": 1062,
+    "total": 1065,
     "since": 2018
   },
   "repoList": [
@@ -1868,11 +1868,11 @@
     {
       "name": "kofra",
       "color": "#3178c6",
-      "stars": 0,
+      "stars": 1,
       "pushed": "2026-12-14",
       "created": "2026-12-14",
-      "size": 657,
-      "commits": 18
+      "size": 3642,
+      "commits": 21
     },
     {
       "name": "markdown-cover-letter",
@@ -2143,5 +2143,5 @@
       "url": "https://dev.to/vineetjk/can-prithvi-eat-this-a-food-companion-i-built-for-my-friend-living-in-a-pg-2nf"
     }
   ],
-  "fetchedAt": "2026-12-14T13:50:42.522Z"
+  "fetchedAt": "2026-12-14T16:15:14.846Z"
 }
