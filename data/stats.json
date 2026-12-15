@@ -6,7 +6,7 @@
   "followers": 20,
   "repos": 57,
   "stars": 38,
-  "mergedPRs": 21,
+  "mergedPRs": 23,
   "languages": [
     {
       "name": "C",
@@ -16,7 +16,7 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 5513362
+      "size": 5519800
     },
     {
       "name": "HTML",
@@ -26,17 +26,17 @@
     {
       "name": "CSS",
       "color": "#663399",
-      "size": 1308844
+      "size": 1309907
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "size": 969276
+      "size": 1017577
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "size": 388143
+      "size": 424231
     },
     {
       "name": "Other",
@@ -1559,7 +1559,7 @@
     }
   ],
   "lifetime": {
-    "total": 1115,
+    "total": 1126,
     "since": 2018
   },
   "repoList": [
@@ -1875,7 +1875,7 @@
       "stars": 1,
       "pushed": "2026-12-15",
       "created": "2026-12-14",
-      "size": 7420,
+      "size": 7669,
       "commits": 66
     },
     {
@@ -2118,6 +2118,16 @@
       "repo": "Alpha-Fin",
       "number": 10,
       "merged": "2026-07-13"
+    },
+    {
+      "repo": "kofra",
+      "number": 1,
+      "merged": "2026-12-15"
+    },
+    {
+      "repo": "kofra",
+      "number": 2,
+      "merged": "2026-12-15"
     }
   ],
   "posts": [
@@ -2147,5 +2157,5 @@
       "url": "https://dev.to/vineetjk/can-prithvi-eat-this-a-food-companion-i-built-for-my-friend-living-in-a-pg-2nf"
     }
   ],
-  "fetchedAt": "2026-12-15T20:49:15.987Z"
+  "fetchedAt": "2026-12-15T23:52:14.152Z"
 }
