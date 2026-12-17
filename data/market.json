@@ -1,20 +1,22 @@
 {
   "version": 1,
   "listedOn": "2026-10-06",
-  "price": 8090,
+  "price": 8895,
   "prevClose": 8090,
   "ath": 21985,
   "session": {
     "date": "2026-12-17",
-    "status": "open",
+    "status": "closed",
     "o": 8090,
-    "h": 8090,
+    "h": 8895,
     "l": 8090,
     "v": 0,
     "trades": 0,
-    "flags": []
+    "flags": [],
+    "c": 8895,
+    "fv": 15410
   },
-  "nextOpen": null,
+  "nextOpen": "2026-12-18",
   "candles": [
     {
       "d": "2026-06-30",
@@ -1156,6 +1158,15 @@
       "c": 8090,
       "v": 0,
       "fv": 15410
+    },
+    {
+      "d": "2026-12-17",
+      "o": 8090,
+      "h": 8895,
+      "l": 8090,
+      "c": 8895,
+      "v": 0,
+      "fv": 15410
     }
   ],
   "holders": {
@@ -1387,6 +1398,10 @@
   ],
   "news": [
     {
+      "t": "2026-12-17T10:35:38.195Z",
+      "text": "Closing bell: $VJK ₹88.95 ▲ +9.95%, fair value ₹154.10"
+    },
+    {
       "t": "2026-12-16T11:40:03.565Z",
       "text": "Dividend: ₹4.00 per share paid out (2 PRs merged)"
     },
@@ -1429,10 +1444,6 @@
     {
       "t": "2026-12-01T15:51:24.715Z",
       "text": "Closing bell: $VJK ₹79.70 ▼ -4.89%, fair value ₹63.25"
-    },
-    {
-      "t": "2026-11-30T10:27:10.713Z",
-      "text": "Closing bell: $VJK ₹83.80 ▼ -3.79%, fair value ₹70.70"
     }
   ],
   "processed": [
@@ -1466,5 +1477,5 @@
     "source": "graphql",
     "perShare": 400
   },
-  "updatedAt": "2026-12-17T05:38:11.276Z"
+  "updatedAt": "2026-12-17T10:35:38.195Z"
 }
