@@ -6,7 +6,7 @@
   "followers": 20,
   "repos": 57,
   "stars": 38,
-  "mergedPRs": 25,
+  "mergedPRs": 27,
   "languages": [
     {
       "name": "C",
@@ -16,32 +16,32 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 5587358
+      "size": 5666913
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "size": 2717544
+      "size": 2717937
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "size": 1362029
+      "size": 1395109
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "size": 1017577
+      "size": 1060654
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "size": 424231
+      "size": 427377
     },
     {
       "name": "Other",
       "color": "#8b949e",
-      "size": 737977
+      "size": 738809
     }
   ],
   "calendar": [
@@ -1519,7 +1519,11 @@
     },
     {
       "d": "2026-12-17",
-      "c": 14
+      "c": 20
+    },
+    {
+      "d": "2026-12-18",
+      "c": 2
     }
   ],
   "stations": [
@@ -1562,12 +1566,12 @@
       "name": "kofra",
       "color": "#3178c6",
       "stars": 1,
-      "commits": 91,
+      "commits": 97,
       "week": "2026-12-13"
     }
   ],
   "lifetime": {
-    "total": 1140,
+    "total": 1148,
     "since": 2018
   },
   "repoList": [
@@ -1883,8 +1887,8 @@
       "stars": 1,
       "pushed": "2026-12-17",
       "created": "2026-12-14",
-      "size": 9022,
-      "commits": 91
+      "size": 9115,
+      "commits": 97
     },
     {
       "name": "markdown-cover-letter",
@@ -2146,6 +2150,16 @@
       "repo": "kofra",
       "number": 4,
       "merged": "2026-12-17"
+    },
+    {
+      "repo": "kofra",
+      "number": 5,
+      "merged": "2026-12-17"
+    },
+    {
+      "repo": "kofra",
+      "number": 6,
+      "merged": "2026-12-17"
     }
   ],
   "posts": [
@@ -2175,5 +2189,5 @@
       "url": "https://dev.to/vineetjk/can-prithvi-eat-this-a-food-companion-i-built-for-my-friend-living-in-a-pg-2nf"
     }
   ],
-  "fetchedAt": "2026-12-17T16:52:24.275Z"
+  "fetchedAt": "2026-12-18T05:02:52.023Z"
 }
