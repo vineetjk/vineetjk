@@ -2252,6 +2252,11 @@
   ],
   "posts": [
     {
+      "title": "I built an open-source app store you can host yourself",
+      "published": "2026-12-18",
+      "url": "https://dev.to/vineetjk/i-built-an-open-source-app-store-you-can-host-yourself-2c4"
+    },
+    {
       "title": "CloudSea: a sunrise forecast for Nandi Hills",
       "published": "2026-10-10",
       "url": "https://dev.to/vineetjk/cloudsea-a-sunrise-forecast-for-nandi-hills-that-the-people-at-the-top-grade-every-morning-3b89"
@@ -2277,5 +2282,5 @@
       "url": "https://dev.to/vineetjk/can-prithvi-eat-this-a-food-companion-i-built-for-my-friend-living-in-a-pg-2nf"
     }
   ],
-  "fetchedAt": "2026-12-19T04:54:57.035Z"
+  "fetchedAt": "2026-12-19T06:50:45.507Z"
 }
