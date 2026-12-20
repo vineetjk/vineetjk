@@ -5,8 +5,8 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/42497152?u=56bd4a2e2e27f41492a6e8e676c9c680ddb89e01&v=4",
   "followers": 20,
   "repos": 58,
-  "stars": 50,
-  "mergedPRs": 44,
+  "stars": 51,
+  "mergedPRs": 53,
   "languages": [
     {
       "name": "C",
@@ -16,7 +16,7 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 5761502
+      "size": 5761555
     },
     {
       "name": "HTML",
@@ -1503,7 +1503,7 @@
     },
     {
       "d": "2026-12-20",
-      "c": 7
+      "c": 18
     }
   ],
   "stations": [
@@ -1545,13 +1545,13 @@
     {
       "name": "kofra",
       "color": "#3178c6",
-      "stars": 11,
-      "commits": 143,
+      "stars": 12,
+      "commits": 149,
       "week": "2026-12-13"
     }
   ],
   "lifetime": {
-    "total": 1222,
+    "total": 1233,
     "since": 2018
   },
   "repoList": [
@@ -1864,11 +1864,11 @@
     {
       "name": "kofra",
       "color": "#3178c6",
-      "stars": 11,
+      "stars": 12,
       "pushed": "2026-12-20",
       "created": "2026-12-14",
-      "size": 13915,
-      "commits": 143
+      "size": 13935,
+      "commits": 149
     },
     {
       "name": "layglot",
@@ -1876,7 +1876,7 @@
       "stars": 1,
       "pushed": "2026-12-20",
       "created": "2026-12-18",
-      "size": 933,
+      "size": 1303,
       "commits": 5
     },
     {
@@ -2226,6 +2226,36 @@
       "merged": "2026-12-18"
     },
     {
+      "repo": "opencode",
+      "number": 2,
+      "merged": "2026-12-20"
+    },
+    {
+      "repo": "opencode",
+      "number": 3,
+      "merged": "2026-12-20"
+    },
+    {
+      "repo": "opencode",
+      "number": 4,
+      "merged": "2026-12-20"
+    },
+    {
+      "repo": "opencode",
+      "number": 6,
+      "merged": "2026-12-20"
+    },
+    {
+      "repo": "opencode",
+      "number": 7,
+      "merged": "2026-12-20"
+    },
+    {
+      "repo": "opencode",
+      "number": 8,
+      "merged": "2026-12-20"
+    },
+    {
       "repo": "kofra",
       "number": 32,
       "merged": "2026-12-20"
@@ -2233,6 +2263,21 @@
     {
       "repo": "kofra",
       "number": 33,
+      "merged": "2026-12-20"
+    },
+    {
+      "repo": "kofra",
+      "number": 34,
+      "merged": "2026-12-20"
+    },
+    {
+      "repo": "kofra",
+      "number": 35,
+      "merged": "2026-12-20"
+    },
+    {
+      "repo": "kofra",
+      "number": 36,
       "merged": "2026-12-20"
     }
   ],
@@ -2268,5 +2313,5 @@
       "url": "https://dev.to/vineetjk/can-prithvi-eat-this-a-food-companion-i-built-for-my-friend-living-in-a-pg-2nf"
     }
   ],
-  "fetchedAt": "2026-12-20T06:57:36.780Z"
+  "fetchedAt": "2026-12-20T17:24:27.689Z"
 }
