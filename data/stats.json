@@ -5,8 +5,8 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/42497152?u=56bd4a2e2e27f41492a6e8e676c9c680ddb89e01&v=4",
   "followers": 20,
   "repos": 58,
-  "stars": 41,
-  "mergedPRs": 42,
+  "stars": 50,
+  "mergedPRs": 43,
   "languages": [
     {
       "name": "C",
@@ -45,34 +45,6 @@
     }
   ],
   "calendar": [
-    {
-      "d": "2025-12-14",
-      "c": 0
-    },
-    {
-      "d": "2025-12-15",
-      "c": 0
-    },
-    {
-      "d": "2025-12-16",
-      "c": 0
-    },
-    {
-      "d": "2025-12-17",
-      "c": 0
-    },
-    {
-      "d": "2025-12-18",
-      "c": 0
-    },
-    {
-      "d": "2025-12-19",
-      "c": 0
-    },
-    {
-      "d": "2025-12-20",
-      "c": 0
-    },
     {
       "d": "2025-12-21",
       "c": 0
@@ -1528,6 +1500,10 @@
     {
       "d": "2026-12-19",
       "c": 10
+    },
+    {
+      "d": "2026-12-20",
+      "c": 4
     }
   ],
   "stations": [
@@ -1569,13 +1545,13 @@
     {
       "name": "kofra",
       "color": "#3178c6",
-      "stars": 3,
-      "commits": 139,
+      "stars": 11,
+      "commits": 141,
       "week": "2026-12-13"
     }
   ],
   "lifetime": {
-    "total": 1215,
+    "total": 1219,
     "since": 2018
   },
   "repoList": [
@@ -1708,7 +1684,7 @@
     {
       "name": "codejaan-web",
       "color": "#e34c26",
-      "stars": 1,
+      "stars": 2,
       "pushed": "2019-10-10",
       "created": "2019-09-29",
       "size": 12,
@@ -1888,11 +1864,11 @@
     {
       "name": "kofra",
       "color": "#3178c6",
-      "stars": 3,
-      "pushed": "2026-12-18",
+      "stars": 11,
+      "pushed": "2026-12-20",
       "created": "2026-12-14",
       "size": 13735,
-      "commits": 139
+      "commits": 141
     },
     {
       "name": "layglot",
@@ -2248,6 +2224,11 @@
       "repo": "kofra",
       "number": 31,
       "merged": "2026-12-18"
+    },
+    {
+      "repo": "kofra",
+      "number": 32,
+      "merged": "2026-12-20"
     }
   ],
   "posts": [
@@ -2282,5 +2263,5 @@
       "url": "https://dev.to/vineetjk/can-prithvi-eat-this-a-food-companion-i-built-for-my-friend-living-in-a-pg-2nf"
     }
   ],
-  "fetchedAt": "2026-12-19T17:49:41.606Z"
+  "fetchedAt": "2026-12-20T04:44:34.372Z"
 }
