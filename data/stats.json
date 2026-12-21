@@ -5,8 +5,8 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/42497152?u=56bd4a2e2e27f41492a6e8e676c9c680ddb89e01&v=4",
   "followers": 20,
   "repos": 59,
-  "stars": 52,
-  "mergedPRs": 55,
+  "stars": 53,
+  "mergedPRs": 57,
   "languages": [
     {
       "name": "C",
@@ -16,7 +16,7 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 5761555
+      "size": 5763750
     },
     {
       "name": "HTML",
@@ -26,7 +26,7 @@
     {
       "name": "CSS",
       "color": "#663399",
-      "size": 1418232
+      "size": 1418837
     },
     {
       "name": "TypeScript",
@@ -36,7 +36,7 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "size": 637485
+      "size": 637759
     },
     {
       "name": "Other",
@@ -1507,7 +1507,7 @@
     },
     {
       "d": "2026-12-21",
-      "c": 8
+      "c": 14
     }
   ],
   "stations": [
@@ -1549,13 +1549,13 @@
     {
       "name": "kofra",
       "color": "#3178c6",
-      "stars": 13,
-      "commits": 153,
+      "stars": 14,
+      "commits": 157,
       "week": "2026-12-13"
     }
   ],
   "lifetime": {
-    "total": 1241,
+    "total": 1247,
     "since": 2018
   },
   "repoList": [
@@ -1835,7 +1835,7 @@
       "stars": 0,
       "pushed": "2026-12-21",
       "created": "2026-12-21",
-      "size": 0,
+      "size": 1,
       "commits": 1
     },
     {
@@ -1877,11 +1877,11 @@
     {
       "name": "kofra",
       "color": "#3178c6",
-      "stars": 13,
+      "stars": 14,
       "pushed": "2026-12-21",
       "created": "2026-12-14",
-      "size": 13973,
-      "commits": 153
+      "size": 14059,
+      "commits": 157
     },
     {
       "name": "layglot",
@@ -2302,6 +2302,16 @@
       "repo": "kofra",
       "number": 38,
       "merged": "2026-12-21"
+    },
+    {
+      "repo": "kofra",
+      "number": 39,
+      "merged": "2026-12-21"
+    },
+    {
+      "repo": "kofra",
+      "number": 40,
+      "merged": "2026-12-21"
     }
   ],
   "posts": [
@@ -2336,5 +2346,5 @@
       "url": "https://dev.to/vineetjk/can-prithvi-eat-this-a-food-companion-i-built-for-my-friend-living-in-a-pg-2nf"
     }
   ],
-  "fetchedAt": "2026-12-21T07:45:07.755Z"
+  "fetchedAt": "2026-12-21T11:14:24.426Z"
 }
