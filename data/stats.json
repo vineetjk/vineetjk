@@ -5,7 +5,7 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/42497152?u=56bd4a2e2e27f41492a6e8e676c9c680ddb89e01&v=4",
   "followers": 20,
   "repos": 58,
-  "stars": 51,
+  "stars": 52,
   "mergedPRs": 53,
   "languages": [
     {
@@ -1504,6 +1504,10 @@
     {
       "d": "2026-12-20",
       "c": 18
+    },
+    {
+      "d": "2026-12-21",
+      "c": 0
     }
   ],
   "stations": [
@@ -1545,7 +1549,7 @@
     {
       "name": "kofra",
       "color": "#3178c6",
-      "stars": 12,
+      "stars": 13,
       "commits": 149,
       "week": "2026-12-13"
     }
@@ -1864,7 +1868,7 @@
     {
       "name": "kofra",
       "color": "#3178c6",
-      "stars": 12,
+      "stars": 13,
       "pushed": "2026-12-20",
       "created": "2026-12-14",
       "size": 13935,
@@ -2313,5 +2317,5 @@
       "url": "https://dev.to/vineetjk/can-prithvi-eat-this-a-food-companion-i-built-for-my-friend-living-in-a-pg-2nf"
     }
   ],
-  "fetchedAt": "2026-12-20T17:24:27.689Z"
+  "fetchedAt": "2026-12-21T05:15:59.839Z"
 }
