@@ -36,7 +36,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/book.bd407f99c0.svg"><img src="assets/light/book.e98b29f0e9.svg" width="100%" alt="Largest shareholder: @Santhu32144 with 55 shares. Last trade: buy 5 at ₹131.40. Market is closed. New orders go through at 09:15 IST on Tue 22 Dec."></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/fundamentals.77d48761c9.svg"><img src="assets/light/fundamentals.ebc65d1e8b.svg" width="100%" alt="Fundamentals from GitHub: 206 contributions in 30 days, 537 in a year, 8-day streak, 59 public repos, 53 stars, 20 followers, 57 merged PRs. Top languages: C, JavaScript, HTML."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/fundamentals.7b598188e5.svg"><img src="assets/light/fundamentals.0d8ec9ff91.svg" width="100%" alt="Fundamentals from GitHub: 206 contributions in 30 days, 537 in a year, 8-day streak, 59 public repos, 55 stars, 21 followers, 57 merged PRs. Top languages: C, JavaScript, HTML."></picture></p>
 
 <details>
 <summary>How does this work?</summary>
