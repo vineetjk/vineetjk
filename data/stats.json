@@ -6,7 +6,7 @@
   "followers": 21,
   "repos": 59,
   "stars": 55,
-  "mergedPRs": 57,
+  "mergedPRs": 59,
   "languages": [
     {
       "name": "C",
@@ -16,7 +16,7 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 5763750
+      "size": 5796808
     },
     {
       "name": "HTML",
@@ -24,14 +24,14 @@
       "size": 2715716
     },
     {
-      "name": "CSS",
-      "color": "#663399",
-      "size": 1418837
-    },
-    {
       "name": "TypeScript",
       "color": "#3178c6",
-      "size": 1364027
+      "size": 1451914
+    },
+    {
+      "name": "CSS",
+      "color": "#663399",
+      "size": 1431639
     },
     {
       "name": "Python",
@@ -41,7 +41,7 @@
     {
       "name": "Other",
       "color": "#8b949e",
-      "size": 817463
+      "size": 843353
     }
   ],
   "calendar": [
@@ -1507,7 +1507,11 @@
     },
     {
       "d": "2026-12-21",
-      "c": 18
+      "c": 22
+    },
+    {
+      "d": "2026-12-22",
+      "c": 11
     }
   ],
   "stations": [
@@ -1550,12 +1554,12 @@
       "name": "kofra",
       "color": "#3178c6",
       "stars": 16,
-      "commits": 157,
+      "commits": 171,
       "week": "2026-12-13"
     }
   ],
   "lifetime": {
-    "total": 1251,
+    "total": 1266,
     "since": 2018
   },
   "repoList": [
@@ -1878,10 +1882,10 @@
       "name": "kofra",
       "color": "#3178c6",
       "stars": 16,
-      "pushed": "2026-12-21",
+      "pushed": "2026-12-22",
       "created": "2026-12-14",
-      "size": 14349,
-      "commits": 157
+      "size": 14355,
+      "commits": 171
     },
     {
       "name": "layglot",
@@ -2312,6 +2316,16 @@
       "repo": "kofra",
       "number": 40,
       "merged": "2026-12-21"
+    },
+    {
+      "repo": "kofra",
+      "number": 47,
+      "merged": "2026-12-22"
+    },
+    {
+      "repo": "kofra",
+      "number": 48,
+      "merged": "2026-12-22"
     }
   ],
   "posts": [
@@ -2346,5 +2360,5 @@
       "url": "https://dev.to/vineetjk/can-prithvi-eat-this-a-food-companion-i-built-for-my-friend-living-in-a-pg-2nf"
     }
   ],
-  "fetchedAt": "2026-12-21T21:10:15.401Z"
+  "fetchedAt": "2026-12-22T06:31:50.833Z"
 }
