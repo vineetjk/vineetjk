@@ -4,8 +4,8 @@
   "name": "Vineet J Karni",
   "avatarUrl": "https://avatars.githubusercontent.com/u/42497152?u=56bd4a2e2e27f41492a6e8e676c9c680ddb89e01&v=4",
   "followers": 21,
-  "repos": 59,
-  "stars": 55,
+  "repos": 58,
+  "stars": 39,
   "mergedPRs": 59,
   "languages": [
     {
@@ -16,32 +16,32 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 5796808
+      "size": 5090882
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "size": 2715716
-    },
-    {
-      "name": "TypeScript",
-      "color": "#3178c6",
-      "size": 1451914
+      "size": 2700202
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "size": 1431639
+      "size": 1201993
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "size": 637759
+      "size": 593727
+    },
+    {
+      "name": "TypeScript",
+      "color": "#3178c6",
+      "size": 299349
     },
     {
       "name": "Other",
       "color": "#8b949e",
-      "size": 843353
+      "size": 671019
     }
   ],
   "calendar": [
@@ -1479,7 +1479,7 @@
     },
     {
       "d": "2026-12-14",
-      "c": 25
+      "c": 24
     },
     {
       "d": "2026-12-15",
@@ -1511,7 +1511,7 @@
     },
     {
       "d": "2026-12-22",
-      "c": 11
+      "c": 12
     }
   ],
   "stations": [
@@ -1553,7 +1553,7 @@
     {
       "name": "kofra",
       "color": "#3178c6",
-      "stars": 16,
+      "stars": 17,
       "commits": 171,
       "week": "2026-12-13"
     }
@@ -1877,15 +1877,6 @@
       "created": "2020-07-24",
       "size": 12394,
       "commits": 0
-    },
-    {
-      "name": "kofra",
-      "color": "#3178c6",
-      "stars": 16,
-      "pushed": "2026-12-22",
-      "created": "2026-12-14",
-      "size": 14355,
-      "commits": 171
     },
     {
       "name": "layglot",
@@ -2360,5 +2351,5 @@
       "url": "https://dev.to/vineetjk/can-prithvi-eat-this-a-food-companion-i-built-for-my-friend-living-in-a-pg-2nf"
     }
   ],
-  "fetchedAt": "2026-12-22T06:31:50.833Z"
+  "fetchedAt": "2026-12-22T10:49:56.187Z"
 }
