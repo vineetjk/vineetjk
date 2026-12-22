@@ -6,7 +6,7 @@
   "followers": 21,
   "repos": 58,
   "stars": 39,
-  "mergedPRs": 62,
+  "mergedPRs": 63,
   "languages": [
     {
       "name": "C",
@@ -1511,7 +1511,7 @@
     },
     {
       "d": "2026-12-22",
-      "c": 38
+      "c": 46
     }
   ],
   "stations": [
@@ -1554,12 +1554,12 @@
       "name": "kofra",
       "color": "#3178c6",
       "stars": 18,
-      "commits": 189,
+      "commits": 191,
       "week": "2026-12-13"
     }
   ],
   "lifetime": {
-    "total": 1292,
+    "total": 1300,
     "since": 2018
   },
   "repoList": [
@@ -2080,11 +2080,6 @@
   "prs": [
     {
       "repo": "tripppyyy",
-      "number": 2,
-      "merged": "2026-03-16"
-    },
-    {
-      "repo": "tripppyyy",
       "number": 3,
       "merged": "2026-03-16"
     },
@@ -2327,6 +2322,11 @@
       "repo": "kofra",
       "number": 57,
       "merged": "2026-12-22"
+    },
+    {
+      "repo": "kofra",
+      "number": 59,
+      "merged": "2026-12-22"
     }
   ],
   "posts": [
@@ -2361,5 +2361,5 @@
       "url": "https://dev.to/vineetjk/can-prithvi-eat-this-a-food-companion-i-built-for-my-friend-living-in-a-pg-2nf"
     }
   ],
-  "fetchedAt": "2026-12-22T17:28:48.336Z"
+  "fetchedAt": "2026-12-22T19:27:20.963Z"
 }
