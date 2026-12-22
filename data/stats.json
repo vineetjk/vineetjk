@@ -6,7 +6,7 @@
   "followers": 21,
   "repos": 58,
   "stars": 39,
-  "mergedPRs": 59,
+  "mergedPRs": 62,
   "languages": [
     {
       "name": "C",
@@ -41,7 +41,7 @@
     {
       "name": "Other",
       "color": "#8b949e",
-      "size": 671019
+      "size": 671017
     }
   ],
   "calendar": [
@@ -1511,7 +1511,7 @@
     },
     {
       "d": "2026-12-22",
-      "c": 12
+      "c": 38
     }
   ],
   "stations": [
@@ -1553,13 +1553,13 @@
     {
       "name": "kofra",
       "color": "#3178c6",
-      "stars": 17,
-      "commits": 171,
+      "stars": 18,
+      "commits": 189,
       "week": "2026-12-13"
     }
   ],
   "lifetime": {
-    "total": 1266,
+    "total": 1292,
     "since": 2018
   },
   "repoList": [
@@ -1837,10 +1837,10 @@
       "name": "homebrew-tap",
       "color": "#701516",
       "stars": 0,
-      "pushed": "2026-12-21",
+      "pushed": "2026-12-22",
       "created": "2026-12-21",
-      "size": 1,
-      "commits": 1
+      "size": 2,
+      "commits": 2
     },
     {
       "name": "iot-gateway",
@@ -2080,11 +2080,6 @@
   "prs": [
     {
       "repo": "tripppyyy",
-      "number": 1,
-      "merged": "2026-03-16"
-    },
-    {
-      "repo": "tripppyyy",
       "number": 2,
       "merged": "2026-03-16"
     },
@@ -2317,6 +2312,21 @@
       "repo": "kofra",
       "number": 48,
       "merged": "2026-12-22"
+    },
+    {
+      "repo": "kofra",
+      "number": 49,
+      "merged": "2026-12-22"
+    },
+    {
+      "repo": "kofra",
+      "number": 56,
+      "merged": "2026-12-22"
+    },
+    {
+      "repo": "kofra",
+      "number": 57,
+      "merged": "2026-12-22"
     }
   ],
   "posts": [
@@ -2351,5 +2361,5 @@
       "url": "https://dev.to/vineetjk/can-prithvi-eat-this-a-food-companion-i-built-for-my-friend-living-in-a-pg-2nf"
     }
   ],
-  "fetchedAt": "2026-12-22T10:49:56.187Z"
+  "fetchedAt": "2026-12-22T17:28:48.336Z"
 }
