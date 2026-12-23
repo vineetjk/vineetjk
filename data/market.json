@@ -1,20 +1,22 @@
 {
   "version": 1,
   "listedOn": "2026-10-06",
-  "price": 11830,
+  "price": 13010,
   "prevClose": 11830,
   "ath": 21985,
   "session": {
     "date": "2026-12-23",
-    "status": "open",
+    "status": "closed",
     "o": 11830,
-    "h": 11830,
+    "h": 13010,
     "l": 11830,
     "v": 0,
     "trades": 0,
-    "flags": []
+    "flags": [],
+    "c": 13010,
+    "fv": 27615
   },
-  "nextOpen": null,
+  "nextOpen": "2026-12-24",
   "candles": [
     {
       "d": "2026-06-30",
@@ -1192,17 +1194,26 @@
       "c": 11830,
       "v": 0,
       "fv": 24240
+    },
+    {
+      "d": "2026-12-23",
+      "o": 11830,
+      "h": 13010,
+      "l": 11830,
+      "c": 13010,
+      "v": 0,
+      "fv": 27615
     }
   ],
   "holders": {
     "Santhu32144": {
       "id": 124969460,
       "avatar": "https://avatars.githubusercontent.com/u/124969460?v=4",
-      "cash": 794000,
+      "cash": 838000,
       "shares": 55,
       "cost": 624000,
       "realized": 0,
-      "dividends": 418000,
+      "dividends": 462000,
       "orders": 3,
       "joinedAt": "2026-10-06T05:25:55.099Z",
       "lastOrderAt": "2026-10-23T10:36:32.791Z"
@@ -1210,11 +1221,11 @@
     "Dev2023-Op": {
       "id": 152665582,
       "avatar": "https://avatars.githubusercontent.com/u/152665582?v=4",
-      "cash": 1007475,
+      "cash": 1011475,
       "shares": 5,
       "cost": 30525,
       "realized": 0,
-      "dividends": 38000,
+      "dividends": 42000,
       "orders": 1,
       "joinedAt": "2026-10-07T23:46:21.970Z",
       "lastOrderAt": "2026-10-07T23:46:21.970Z"
@@ -1234,11 +1245,11 @@
     "creepernet": {
       "id": 22804701,
       "avatar": "https://avatars.githubusercontent.com/u/22804701?v=4",
-      "cash": 1004425,
+      "cash": 1008425,
       "shares": 5,
       "cost": 33575,
       "realized": 0,
-      "dividends": 38000,
+      "dividends": 42000,
       "orders": 1,
       "joinedAt": "2026-10-08T10:18:40.490Z",
       "lastOrderAt": "2026-10-08T10:18:40.490Z"
@@ -1246,11 +1257,11 @@
     "partham20": {
       "id": 123355647,
       "avatar": "https://avatars.githubusercontent.com/u/123355647?v=4",
-      "cash": 792300,
+      "cash": 816300,
       "shares": 30,
       "cost": 435700,
       "realized": 0,
-      "dividends": 228000,
+      "dividends": 252000,
       "orders": 2,
       "joinedAt": "2026-10-21T05:51:16.226Z",
       "lastOrderAt": "2026-11-18T05:56:59.000Z"
@@ -1258,11 +1269,11 @@
     "PingPongPlus": {
       "id": 180537317,
       "avatar": "https://avatars.githubusercontent.com/u/180537317?v=4",
-      "cash": 671500,
+      "cash": 691500,
       "shares": 25,
       "cost": 518500,
       "realized": 0,
-      "dividends": 190000,
+      "dividends": 210000,
       "orders": 1,
       "joinedAt": "2026-10-31T19:49:32.804Z",
       "lastOrderAt": "2026-10-31T19:49:32.804Z"
@@ -1270,11 +1281,11 @@
     "lavishlohiya": {
       "id": 211787438,
       "avatar": "https://avatars.githubusercontent.com/u/211787438?v=4",
-      "cash": 652000,
+      "cash": 672000,
       "shares": 25,
       "cost": 538000,
       "realized": 0,
-      "dividends": 190000,
+      "dividends": 210000,
       "orders": 1,
       "joinedAt": "2026-11-01T12:47:13.963Z",
       "lastOrderAt": "2026-11-01T12:47:13.963Z"
@@ -1282,11 +1293,11 @@
     "ladecruze": {
       "id": 39010220,
       "avatar": "https://avatars.githubusercontent.com/u/39010220?v=4",
-      "cash": 640375,
+      "cash": 660375,
       "shares": 25,
       "cost": 549625,
       "realized": 0,
-      "dividends": 190000,
+      "dividends": 210000,
       "orders": 1,
       "joinedAt": "2026-11-01T17:05:27.809Z",
       "lastOrderAt": "2026-11-01T17:05:27.809Z"
@@ -1423,6 +1434,14 @@
   ],
   "news": [
     {
+      "t": "2026-12-23T10:57:11.127Z",
+      "text": "Dividend: ₹8.00 per share paid out (4 PRs merged)"
+    },
+    {
+      "t": "2026-12-23T10:57:11.127Z",
+      "text": "Closing bell: $VJK ₹130.10 ▲ +9.97%, fair value ₹276.15"
+    },
+    {
       "t": "2026-12-22T10:49:56.187Z",
       "text": "Dividend: ₹4.00 per share paid out (2 PRs merged)"
     },
@@ -1461,14 +1480,6 @@
     {
       "t": "2026-12-15T10:09:13.486Z",
       "text": "Closing bell: $VJK ₹73.55 ▲ +9.94%, fair value ₹130.40"
-    },
-    {
-      "t": "2026-12-14T13:50:42.522Z",
-      "text": "Closing bell: $VJK ₹66.90 ▲ +8.60%, fair value ₹88.05"
-    },
-    {
-      "t": "2026-12-11T14:52:15.518Z",
-      "text": "Closing bell: $VJK ₹61.60 ▼ -2.69%, fair value ₹54.75"
     }
   ],
   "processed": [
@@ -1498,9 +1509,9 @@
     26
   ],
   "dividends": {
-    "mergedPRs": 59,
+    "mergedPRs": 63,
     "source": "graphql",
-    "perShare": 7600
+    "perShare": 8400
   },
-  "updatedAt": "2026-12-23T05:48:56.597Z"
+  "updatedAt": "2026-12-23T10:57:11.127Z"
 }
