@@ -4,9 +4,9 @@
   "name": "Vineet J Karni",
   "avatarUrl": "https://avatars.githubusercontent.com/u/42497152?u=56bd4a2e2e27f41492a6e8e676c9c680ddb89e01&v=4",
   "followers": 21,
-  "repos": 58,
+  "repos": 59,
   "stars": 39,
-  "mergedPRs": 70,
+  "mergedPRs": 73,
   "languages": [
     {
       "name": "C",
@@ -16,32 +16,32 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 5090882
+      "size": 6599955
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "size": 2700202
+      "size": 2702330
     },
     {
       "name": "CSS",
       "color": "#663399",
-      "size": 1201993
+      "size": 1205856
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "size": 593727
+      "size": 905952
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "size": 299349
+      "size": 451344
     },
     {
       "name": "Other",
       "color": "#8b949e",
-      "size": 671017
+      "size": 680279
     }
   ],
   "calendar": [
@@ -1527,7 +1527,7 @@
     },
     {
       "d": "2026-12-26",
-      "c": 6
+      "c": 12
     }
   ],
   "stations": [
@@ -1575,7 +1575,7 @@
     }
   ],
   "lifetime": {
-    "total": 1369,
+    "total": 1375,
     "since": 2018
   },
   "repoList": [
@@ -1963,7 +1963,7 @@
       "stars": 8,
       "pushed": "2026-12-26",
       "created": "2026-10-19",
-      "size": 1194,
+      "size": 1259,
       "commits": 8
     },
     {
@@ -1974,6 +1974,15 @@
       "created": "2020-05-01",
       "size": 582,
       "commits": 0
+    },
+    {
+      "name": "reel-agents",
+      "color": "#f1e05a",
+      "stars": 0,
+      "pushed": "2026-12-26",
+      "created": "2026-12-25",
+      "size": 2258,
+      "commits": 9
     },
     {
       "name": "resume",
@@ -2094,21 +2103,6 @@
     }
   ],
   "prs": [
-    {
-      "repo": "Alpha-Fin",
-      "number": 10,
-      "merged": "2026-07-13"
-    },
-    {
-      "repo": "kofra",
-      "number": 1,
-      "merged": "2026-12-15"
-    },
-    {
-      "repo": "kofra",
-      "number": 2,
-      "merged": "2026-12-15"
-    },
     {
       "repo": "kofra",
       "number": 3,
@@ -2343,6 +2337,21 @@
       "repo": "kofra",
       "number": 65,
       "merged": "2026-12-24"
+    },
+    {
+      "repo": "reel-agents",
+      "number": 1,
+      "merged": "2026-12-26"
+    },
+    {
+      "repo": "reel-agents",
+      "number": 2,
+      "merged": "2026-12-26"
+    },
+    {
+      "repo": "reel-agents",
+      "number": 3,
+      "merged": "2026-12-26"
     }
   ],
   "posts": [
@@ -2377,5 +2386,5 @@
       "url": "https://dev.to/vineetjk/can-prithvi-eat-this-a-food-companion-i-built-for-my-friend-living-in-a-pg-2nf"
     }
   ],
-  "fetchedAt": "2026-12-26T07:42:38.140Z"
+  "fetchedAt": "2026-12-26T17:44:26.687Z"
 }
