@@ -5,8 +5,8 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/42497152?u=56bd4a2e2e27f41492a6e8e676c9c680ddb89e01&v=4",
   "followers": 21,
   "repos": 59,
-  "stars": 39,
-  "mergedPRs": 74,
+  "stars": 40,
+  "mergedPRs": 81,
   "languages": [
     {
       "name": "C",
@@ -21,7 +21,7 @@
     {
       "name": "HTML",
       "color": "#e34c26",
-      "size": 2702330
+      "size": 2702996
     },
     {
       "name": "CSS",
@@ -31,48 +31,20 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "size": 905952
+      "size": 965846
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "size": 451344
+      "size": 462310
     },
     {
       "name": "Other",
       "color": "#8b949e",
-      "size": 680279
+      "size": 774164
     }
   ],
   "calendar": [
-    {
-      "d": "2025-12-21",
-      "c": 0
-    },
-    {
-      "d": "2025-12-22",
-      "c": 0
-    },
-    {
-      "d": "2025-12-23",
-      "c": 0
-    },
-    {
-      "d": "2025-12-24",
-      "c": 0
-    },
-    {
-      "d": "2025-12-25",
-      "c": 0
-    },
-    {
-      "d": "2025-12-26",
-      "c": 0
-    },
-    {
-      "d": "2025-12-27",
-      "c": 0
-    },
     {
       "d": "2025-12-28",
       "c": 0
@@ -1523,11 +1495,15 @@
     },
     {
       "d": "2026-12-25",
-      "c": 2
+      "c": 3
     },
     {
       "d": "2026-12-26",
-      "c": 18
+      "c": 28
+    },
+    {
+      "d": "2026-12-27",
+      "c": 12
     }
   ],
   "stations": [
@@ -1569,13 +1545,13 @@
     {
       "name": "reel-agents",
       "color": "#f1e05a",
-      "stars": 0,
-      "commits": 11,
+      "stars": 1,
+      "commits": 23,
       "week": "2026-12-20"
     }
   ],
   "lifetime": {
-    "total": 1381,
+    "total": 1404,
     "since": 2018
   },
   "repoList": [
@@ -1963,8 +1939,8 @@
       "stars": 8,
       "pushed": "2026-12-26",
       "created": "2026-10-19",
-      "size": 1259,
-      "commits": 8
+      "size": 1260,
+      "commits": 10
     },
     {
       "name": "react-profile-card",
@@ -1978,11 +1954,11 @@
     {
       "name": "reel-agents",
       "color": "#f1e05a",
-      "stars": 0,
-      "pushed": "2026-12-26",
+      "stars": 1,
+      "pushed": "2026-12-27",
       "created": "2026-12-25",
-      "size": 2258,
-      "commits": 11
+      "size": 5583,
+      "commits": 23
     },
     {
       "name": "resume",
@@ -2104,43 +2080,8 @@
   ],
   "prs": [
     {
-      "repo": "kofra",
-      "number": 4,
-      "merged": "2026-12-17"
-    },
-    {
-      "repo": "kofra",
-      "number": 5,
-      "merged": "2026-12-17"
-    },
-    {
-      "repo": "kofra",
-      "number": 6,
-      "merged": "2026-12-17"
-    },
-    {
-      "repo": "opencode",
-      "number": 1,
-      "merged": "2026-12-18"
-    },
-    {
       "repo": "opencode",
       "number": 5,
-      "merged": "2026-12-18"
-    },
-    {
-      "repo": "kofra",
-      "number": 7,
-      "merged": "2026-12-18"
-    },
-    {
-      "repo": "kofra",
-      "number": 8,
-      "merged": "2026-12-18"
-    },
-    {
-      "repo": "kofra",
-      "number": 21,
       "merged": "2026-12-18"
     },
     {
@@ -2339,6 +2280,11 @@
       "merged": "2026-12-26"
     },
     {
+      "repo": "quiettv",
+      "number": 1,
+      "merged": "2026-12-26"
+    },
+    {
       "repo": "reel-agents",
       "number": 2,
       "merged": "2026-12-26"
@@ -2352,6 +2298,36 @@
       "repo": "reel-agents",
       "number": 4,
       "merged": "2026-12-26"
+    },
+    {
+      "repo": "reel-agents",
+      "number": 5,
+      "merged": "2026-12-26"
+    },
+    {
+      "repo": "reel-agents",
+      "number": 6,
+      "merged": "2026-12-26"
+    },
+    {
+      "repo": "reel-agents",
+      "number": 7,
+      "merged": "2026-12-26"
+    },
+    {
+      "repo": "reel-agents",
+      "number": 8,
+      "merged": "2026-12-26"
+    },
+    {
+      "repo": "reel-agents",
+      "number": 9,
+      "merged": "2026-12-26"
+    },
+    {
+      "repo": "reel-agents",
+      "number": 10,
+      "merged": "2026-12-27"
     }
   ],
   "posts": [
@@ -2386,5 +2362,5 @@
       "url": "https://dev.to/vineetjk/can-prithvi-eat-this-a-food-companion-i-built-for-my-friend-living-in-a-pg-2nf"
     }
   ],
-  "fetchedAt": "2026-12-26T18:18:05.106Z"
+  "fetchedAt": "2026-12-27T05:28:58.424Z"
 }
