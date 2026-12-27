@@ -6,7 +6,7 @@
   "followers": 21,
   "repos": 59,
   "stars": 40,
-  "mergedPRs": 81,
+  "mergedPRs": 85,
   "languages": [
     {
       "name": "C",
@@ -16,12 +16,12 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 6599955
+      "size": 6656043
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "size": 2702996
+      "size": 2703477
     },
     {
       "name": "CSS",
@@ -31,12 +31,12 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "size": 965846
+      "size": 1012826
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "size": 462310
+      "size": 472157
     },
     {
       "name": "Other",
@@ -1503,7 +1503,7 @@
     },
     {
       "d": "2026-12-27",
-      "c": 13
+      "c": 24
     }
   ],
   "stations": [
@@ -1546,12 +1546,12 @@
       "name": "reel-agents",
       "color": "#f1e05a",
       "stars": 1,
-      "commits": 23,
+      "commits": 32,
       "week": "2026-12-20"
     }
   ],
   "lifetime": {
-    "total": 1405,
+    "total": 1416,
     "since": 2018
   },
   "repoList": [
@@ -1957,8 +1957,8 @@
       "stars": 1,
       "pushed": "2026-12-27",
       "created": "2026-12-25",
-      "size": 5699,
-      "commits": 23
+      "size": 5765,
+      "commits": 32
     },
     {
       "name": "resume",
@@ -2086,11 +2086,6 @@
     },
     {
       "repo": "kofra",
-      "number": 22,
-      "merged": "2026-12-18"
-    },
-    {
-      "repo": "kofra",
       "number": 23,
       "merged": "2026-12-18"
     },
@@ -2133,21 +2128,6 @@
       "repo": "kofra",
       "number": 31,
       "merged": "2026-12-18"
-    },
-    {
-      "repo": "opencode",
-      "number": 2,
-      "merged": "2026-12-20"
-    },
-    {
-      "repo": "opencode",
-      "number": 3,
-      "merged": "2026-12-20"
-    },
-    {
-      "repo": "opencode",
-      "number": 4,
-      "merged": "2026-12-20"
     },
     {
       "repo": "opencode",
@@ -2328,6 +2308,26 @@
       "repo": "reel-agents",
       "number": 10,
       "merged": "2026-12-27"
+    },
+    {
+      "repo": "reel-agents",
+      "number": 11,
+      "merged": "2026-12-27"
+    },
+    {
+      "repo": "reel-agents",
+      "number": 12,
+      "merged": "2026-12-27"
+    },
+    {
+      "repo": "reel-agents",
+      "number": 13,
+      "merged": "2026-12-27"
+    },
+    {
+      "repo": "reel-agents",
+      "number": 14,
+      "merged": "2026-12-27"
     }
   ],
   "posts": [
@@ -2362,5 +2362,5 @@
       "url": "https://dev.to/vineetjk/can-prithvi-eat-this-a-food-companion-i-built-for-my-friend-living-in-a-pg-2nf"
     }
   ],
-  "fetchedAt": "2026-12-27T07:41:05.598Z"
+  "fetchedAt": "2026-12-27T18:07:48.031Z"
 }
