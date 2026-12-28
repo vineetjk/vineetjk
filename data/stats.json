@@ -6,7 +6,7 @@
   "followers": 21,
   "repos": 59,
   "stars": 40,
-  "mergedPRs": 85,
+  "mergedPRs": 86,
   "languages": [
     {
       "name": "C",
@@ -31,12 +31,12 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "size": 1012826
+      "size": 1021390
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "size": 472157
+      "size": 472188
     },
     {
       "name": "Other",
@@ -1507,7 +1507,7 @@
     },
     {
       "d": "2026-12-28",
-      "c": 0
+      "c": 3
     }
   ],
   "stations": [
@@ -1550,12 +1550,12 @@
       "name": "reel-agents",
       "color": "#f1e05a",
       "stars": 1,
-      "commits": 32,
-      "week": "2026-12-20"
+      "commits": 34,
+      "week": "2026-12-27"
     }
   ],
   "lifetime": {
-    "total": 1416,
+    "total": 1419,
     "since": 2018
   },
   "repoList": [
@@ -1959,10 +1959,10 @@
       "name": "reel-agents",
       "color": "#f1e05a",
       "stars": 1,
-      "pushed": "2026-12-27",
+      "pushed": "2026-12-28",
       "created": "2026-12-25",
-      "size": 5765,
-      "commits": 32
+      "size": 5803,
+      "commits": 34
     },
     {
       "name": "resume",
@@ -2083,11 +2083,6 @@
     }
   ],
   "prs": [
-    {
-      "repo": "opencode",
-      "number": 5,
-      "merged": "2026-12-18"
-    },
     {
       "repo": "kofra",
       "number": 23,
@@ -2332,6 +2327,11 @@
       "repo": "reel-agents",
       "number": 14,
       "merged": "2026-12-27"
+    },
+    {
+      "repo": "reel-agents",
+      "number": 15,
+      "merged": "2026-12-28"
     }
   ],
   "posts": [
@@ -2366,5 +2366,5 @@
       "url": "https://dev.to/vineetjk/can-prithvi-eat-this-a-food-companion-i-built-for-my-friend-living-in-a-pg-2nf"
     }
   ],
-  "fetchedAt": "2026-12-28T05:58:33.257Z"
+  "fetchedAt": "2026-12-28T20:43:25.910Z"
 }
