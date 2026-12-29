@@ -1546,7 +1546,7 @@
     {
       "name": "kofra",
       "color": "#3178c6",
-      "stars": 19,
+      "stars": 20,
       "commits": 208,
       "week": "2026-12-13"
     },
@@ -2370,5 +2370,5 @@
       "url": "https://dev.to/vineetjk/can-prithvi-eat-this-a-food-companion-i-built-for-my-friend-living-in-a-pg-2nf"
     }
   ],
-  "fetchedAt": "2026-12-29T06:55:28.964Z"
+  "fetchedAt": "2026-12-29T11:42:46.546Z"
 }
