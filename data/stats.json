@@ -6,7 +6,7 @@
   "followers": 21,
   "repos": 59,
   "stars": 40,
-  "mergedPRs": 86,
+  "mergedPRs": 87,
   "languages": [
     {
       "name": "C",
@@ -1563,7 +1563,7 @@
     }
   ],
   "lifetime": {
-    "total": 1419,
+    "total": 1420,
     "since": 2018
   },
   "repoList": [
@@ -2093,11 +2093,6 @@
   "prs": [
     {
       "repo": "kofra",
-      "number": 23,
-      "merged": "2026-12-18"
-    },
-    {
-      "repo": "kofra",
       "number": 24,
       "merged": "2026-12-18"
     },
@@ -2340,6 +2335,11 @@
       "repo": "reel-agents",
       "number": 15,
       "merged": "2026-12-28"
+    },
+    {
+      "repo": "winget-pkgs",
+      "number": 512123,
+      "merged": "2026-12-30"
     }
   ],
   "posts": [
@@ -2374,5 +2374,5 @@
       "url": "https://dev.to/vineetjk/can-prithvi-eat-this-a-food-companion-i-built-for-my-friend-living-in-a-pg-2nf"
     }
   ],
-  "fetchedAt": "2026-12-30T05:58:51.929Z"
+  "fetchedAt": "2026-12-30T20:24:37.611Z"
 }
